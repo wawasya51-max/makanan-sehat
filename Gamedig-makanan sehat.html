@@ -1,0 +1,2386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Makanan Sehat - Media Pembelajaran Anak 5-6 Tahun</title>
+<style>
+  :root {
+    --bg-cream: #FFFDF5;
+    --bg-sun: #FFF3C4;
+    --bg-mint: #E6F9EC;
+    --bg-peach: #FFE8D6;
+    --bg-berry: #FFE3EC;
+    --ink-dark: #2B2623;
+    --ink-brown: #5C4738;
+    --ink-green: #1B6B3A;
+    --ink-orange: #B84A00;
+    --ink-berry: #9E1B4C;
+    --btn-green: #2ECC71;
+    --btn-green-dark: #1E9E54;
+    --btn-orange: #FF8C24;
+    --btn-orange-dark: #D66800;
+    --btn-yellow: #FFD43B;
+    --btn-yellow-dark: #E0A800;
+    --btn-pink: #FF6B9D;
+    --btn-pink-dark: #CC4474;
+    --border-warm: #E8D5B7;
+    --shadow-soft: 0 8px 20px rgba(92, 71, 56, 0.12);
+    --radius-lg: 26px;
+    --radius-md: 18px;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Comic Sans MS", "Chalkboard SE", "Trebuchet MS", Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--ink-dark);
+    background: linear-gradient(180deg, #FFF8DC 0%, #FFFDF5 45%, #EBFBF0 100%);
+    min-height: 100vh;
+  }
+
+  a {
+    color: var(--ink-green);
+    text-decoration: none;
+  }
+
+  .app-shell {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 16px 16px 48px;
+  }
+
+  .top-header {
+    background: #FFFFFF;
+    border: 4px solid var(--btn-yellow);
+    border-radius: var(--radius-lg);
+    padding: 16px 20px;
+    box-shadow: var(--shadow-soft);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+
+  .brand-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .brand-emoji {
+    font-size: 48px;
+    line-height: 1;
+    background: var(--bg-sun);
+    padding: 10px;
+    border-radius: 20px;
+    border: 3px solid var(--btn-orange);
+  }
+
+  .brand-title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--ink-green);
+  }
+
+  .brand-sub {
+    margin: 2px 0 0;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--ink-brown);
+  }
+
+  .voice-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .star-badge {
+    background: var(--bg-sun);
+    border: 3px solid var(--btn-yellow-dark);
+    color: var(--ink-brown);
+    font-weight: 800;
+    font-size: 19px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .btn {
+    border: none;
+    border-radius: 18px;
+    padding: 14px 20px;
+    font-family: inherit;
+    font-size: 19px;
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: transform 0.12s ease, filter 0.12s ease;
+    min-height: 54px;
+  }
+
+  .btn:hover {
+    filter: brightness(1.04);
+  }
+
+  .btn:active {
+    transform: translateY(3px);
+  }
+
+  .btn-green {
+    background: var(--btn-green);
+    color: #FFFFFF;
+    box-shadow: 0 5px 0 var(--btn-green-dark);
+  }
+
+  .btn-orange {
+    background: var(--btn-orange);
+    color: #FFFFFF;
+    box-shadow: 0 5px 0 var(--btn-orange-dark);
+  }
+
+  .btn-yellow {
+    background: var(--btn-yellow);
+    color: var(--ink-dark);
+    box-shadow: 0 5px 0 var(--btn-yellow-dark);
+  }
+
+  .btn-pink {
+    background: var(--btn-pink);
+    color: #FFFFFF;
+    box-shadow: 0 5px 0 var(--btn-pink-dark);
+  }
+
+  .btn-cream {
+    background: #FFF9E6;
+    color: var(--ink-dark);
+    border: 3px solid var(--btn-orange);
+    box-shadow: 0 4px 0 #E0B482;
+  }
+
+  .btn-sm {
+    padding: 10px 14px;
+    font-size: 16px;
+    min-height: 44px;
+    border-radius: 14px;
+  }
+
+  .main-nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+
+  .nav-btn {
+    background: #FFFFFF;
+    color: var(--ink-dark);
+    border: 3px solid var(--border-warm);
+    border-bottom: 6px solid var(--border-warm);
+    border-radius: 20px;
+    padding: 12px 10px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.14s ease;
+  }
+
+  .nav-btn .nav-icon {
+    font-size: 28px;
+  }
+
+  .nav-btn.active {
+    background: var(--btn-yellow);
+    color: var(--ink-dark);
+    border-color: var(--btn-yellow-dark);
+    border-bottom: 6px solid var(--btn-yellow-dark);
+    transform: translateY(-2px);
+  }
+
+  .section-panel {
+    display: none;
+    animation: fadeIn 0.25s ease;
+  }
+
+  .section-panel.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .card {
+    background: #FFFFFF;
+    border: 4px solid var(--border-warm);
+    border-radius: var(--radius-lg);
+    padding: 22px;
+    box-shadow: var(--shadow-soft);
+    margin-bottom: 20px;
+  }
+
+  .card-mint {
+    background: var(--bg-mint);
+    border-color: #7ED99C;
+  }
+
+  .card-peach {
+    background: var(--bg-peach);
+    border-color: #FFB87A;
+  }
+
+  .card-sun {
+    background: var(--bg-sun);
+    border-color: #F5C427;
+  }
+
+  .section-title {
+    margin: 0 0 8px;
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--ink-orange);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .section-lead {
+    margin: 0 0 18px;
+    font-size: 21px;
+    color: var(--ink-brown);
+    font-weight: 700;
+  }
+
+  .hero-box {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 20px;
+    align-items: center;
+  }
+
+  @media (max-width: 780px) {
+    .hero-box {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .hero-title {
+    margin: 0 0 12px;
+    font-size: 34px;
+    line-height: 1.25;
+    color: var(--ink-green);
+    font-weight: 900;
+  }
+
+  .hero-plate {
+    background: #FFFDF5;
+    border: 5px dashed var(--btn-green);
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 16px;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .hero-plate .emojis-ring {
+    font-size: 40px;
+    line-height: 1.25;
+  }
+
+  .quick-menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+  }
+
+  .materi-list {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0 0;
+    display: grid;
+    gap: 12px;
+  }
+
+  .materi-item {
+    background: #FFFFFF;
+    border: 3px solid #E5D6BE;
+    border-radius: 18px;
+    padding: 14px 18px;
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .food-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+  }
+
+  .food-chip {
+    background: #FFFFFF;
+    border: 3px solid var(--border-warm);
+    border-radius: 20px;
+    padding: 12px 16px;
+    font-size: 21px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 0 rgba(0,0,0,0.06);
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 18px;
+  }
+
+  .song-lyrics-box {
+    background: #FFFFFF;
+    border: 4px solid var(--btn-pink);
+    border-radius: 24px;
+    padding: 20px;
+    margin: 16px 0;
+  }
+
+  .lyric-line {
+    font-size: 26px;
+    font-weight: 800;
+    padding: 10px 16px;
+    margin: 6px 0;
+    border-radius: 16px;
+    color: var(--ink-dark);
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
+
+  .lyric-line.active-line {
+    background: var(--btn-yellow);
+    color: var(--ink-brown);
+    transform: scale(1.02);
+    border: 3px solid var(--btn-orange);
+    box-shadow: 0 4px 12px rgba(255, 140, 36, 0.25);
+  }
+
+  .video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+  }
+
+  .video-card {
+    background: #FFFFFF;
+    border: 4px solid var(--border-warm);
+    border-radius: 22px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .video-thumb {
+    background: var(--bg-sun);
+    border: 3px solid var(--btn-yellow);
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    font-size: 46px;
+  }
+
+  .video-title {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--ink-dark);
+  }
+
+  .lkpd-header-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+    background: var(--bg-sun);
+    border: 3px solid var(--btn-yellow-dark);
+    border-radius: 20px;
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+
+  .field-group label {
+    display: block;
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 6px;
+    color: var(--ink-brown);
+  }
+
+  .field-group input {
+    width: 100%;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 700;
+    border: 3px solid var(--btn-orange);
+    border-radius: 14px;
+    background: #FFFFFF;
+    color: var(--ink-dark);
+  }
+
+  .lkpd-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .lkpd-tab-btn {
+    padding: 10px 16px;
+    border-radius: 14px;
+    border: 3px solid var(--border-warm);
+    background: #FFFFFF;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 800;
+    cursor: pointer;
+    color: var(--ink-dark);
+  }
+
+  .lkpd-tab-btn.active {
+    background: var(--btn-green);
+    color: #FFFFFF;
+    border-color: var(--btn-green-dark);
+  }
+
+  .lkpd-sheet {
+    display: none;
+  }
+
+  .lkpd-sheet.active {
+    display: block;
+  }
+
+  .selectable-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+  }
+
+  .choice-tile {
+    background: #FFFDF5;
+    border: 4px solid var(--border-warm);
+    border-radius: 20px;
+    padding: 14px 10px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 20px;
+    transition: all 0.14s ease;
+    user-select: none;
+  }
+
+  .choice-tile .big-emoji {
+    font-size: 44px;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .choice-tile.circled {
+    border-color: var(--btn-green-dark);
+    background: #D4F7E0;
+    box-shadow: 0 0 0 4px rgba(46, 204, 113, 0.35);
+  }
+
+  .choice-tile.wrong-mark {
+    border-color: var(--btn-pink-dark);
+    background: #FFE0EA;
+  }
+
+  .lkpd-row-match {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #FFFDF5;
+    border: 3px solid var(--border-warm);
+    border-radius: 18px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+  }
+
+  .lkpd-row-match select {
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 19px;
+    font-weight: 800;
+    border-radius: 12px;
+    border: 3px solid var(--btn-orange);
+    background: #FFFFFF;
+    color: var(--ink-dark);
+  }
+
+  .color-palette {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+    align-items: center;
+  }
+
+  .swatch-btn {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 4px solid #FFFFFF;
+    box-shadow: 0 0 0 3px var(--ink-brown);
+    cursor: pointer;
+  }
+
+  .swatch-btn.selected {
+    transform: scale(1.15);
+    box-shadow: 0 0 0 4px var(--ink-dark);
+  }
+
+  canvas.draw-pad {
+    background: #FFFFFF;
+    border: 4px solid var(--btn-orange);
+    border-radius: 20px;
+    max-width: 100%;
+    touch-action: none;
+    cursor: crosshair;
+  }
+
+  .plate-dropzone {
+    min-height: 190px;
+    background: #FFFDF5;
+    border: 5px dashed var(--btn-green-dark);
+    border-radius: 24px;
+    padding: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 12px;
+  }
+
+  .trace-word-display {
+    font-size: 64px;
+    font-weight: 900;
+    letter-spacing: 14px;
+    text-align: center;
+    color: transparent;
+    -webkit-text-stroke: 3px var(--btn-orange);
+    background: repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 28px,
+      #E8D5B7 29px,
+      transparent 30px
+    );
+    padding: 10px;
+    margin: 10px 0;
+  }
+
+  .level-map {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .level-pill {
+    background: #FFFFFF;
+    border: 3px solid var(--border-warm);
+    border-radius: 16px;
+    padding: 10px 6px;
+    text-align: center;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    color: var(--ink-dark);
+  }
+
+  .level-pill.current {
+    background: var(--btn-yellow);
+    border-color: var(--btn-orange);
+    box-shadow: 0 4px 0 var(--btn-orange-dark);
+  }
+
+  .level-pill.done {
+    background: #D4F7E0;
+    border-color: var(--btn-green-dark);
+    color: var(--ink-green);
+  }
+
+  .level-pill.locked {
+    background: #F2ECE1;
+    color: #9E8E7A;
+    cursor: not-allowed;
+    opacity: 0.75;
+  }
+
+  .game-arena {
+    background: #FFFDF5;
+    border: 4px solid var(--btn-orange);
+    border-radius: 24px;
+    padding: 22px;
+    min-height: 280px;
+  }
+
+  .memory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(75px, 1fr));
+    gap: 12px;
+    max-width: 520px;
+    margin: 14px auto;
+  }
+
+  .memory-card {
+    height: 92px;
+    border-radius: 18px;
+    border: 4px solid var(--btn-orange);
+    background: var(--bg-sun);
+    font-size: 38px;
+    font-weight: 900;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink-brown);
+  }
+
+  .memory-card.revealed,
+  .memory-card.matched {
+    background: #FFFFFF;
+    border-color: var(--btn-green-dark);
+  }
+
+  .memory-card.matched {
+    background: #D4F7E0;
+  }
+
+  .feedback-banner {
+    margin-top: 16px;
+    padding: 14px 18px;
+    border-radius: 18px;
+    font-size: 22px;
+    font-weight: 800;
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .feedback-banner.show {
+    display: flex;
+  }
+
+  .feedback-ok {
+    background: #D4F7E0;
+    border: 3px solid var(--btn-green-dark);
+    color: var(--ink-green);
+  }
+
+  .feedback-retry {
+    background: var(--bg-peach);
+    border: 3px solid var(--btn-orange);
+    color: var(--ink-orange);
+  }
+
+  .trophy-box {
+    text-align: center;
+    padding: 26px;
+    background: var(--bg-sun);
+    border: 5px solid var(--btn-yellow-dark);
+    border-radius: 28px;
+  }
+
+  .trophy-icon {
+    font-size: 84px;
+    line-height: 1.1;
+  }
+
+  .dev-card {
+    background: linear-gradient(135deg, #FFF8DC 0%, #E6F9EC 100%);
+    border: 4px solid var(--btn-green);
+    border-radius: 26px;
+    padding: 24px;
+  }
+
+  .dev-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    background: #FFFFFF;
+    border-radius: 18px;
+    overflow: hidden;
+  }
+
+  .dev-table td {
+    padding: 14px 18px;
+    border-bottom: 2px solid #F0E4D0;
+    font-size: 21px;
+  }
+
+  .dev-table td:first-child {
+    font-weight: 800;
+    color: var(--ink-brown);
+    width: 210px;
+  }
+
+  .dev-table td:last-child {
+    font-weight: 800;
+    color: var(--ink-dark);
+  }
+
+  @media print {
+    .main-nav,
+    .voice-toolbar,
+    .btn,
+    .lkpd-tabs,
+    .no-print {
+      display: none !important;
+    }
+    body {
+      background: #FFFFFF;
+      font-size: 16px;
+    }
+    .lkpd-sheet {
+      display: block !important;
+      page-break-inside: avoid;
+      margin-bottom: 24px;
+    }
+    .card {
+      box-shadow: none;
+      border-width: 2px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <header class="top-header">
+    <div class="brand-box">
+      <div class="brand-emoji" aria-hidden="true">🥗🍎🥕</div>
+      <div>
+        <h1 class="brand-title">MAKANAN SEHAT</h1>
+        <p class="brand-sub">Belajar Ceria Anak Usia 5–6 Tahun</p>
+      </div>
+    </div>
+
+    <div class="voice-toolbar">
+      <div class="star-badge" id="globalStarBadge">⭐ Bintang: <span id="starCount">0</span></div>
+      <button type="button" class="btn btn-green btn-sm" id="btnReadPage" onclick="readActiveSection()">
+        🔊 Bacakan Halaman
+      </button>
+      <button type="button" class="btn btn-pink btn-sm" id="btnStopVoice" onclick="stopAllAudio()">
+        ⏹️ Stop Suara
+      </button>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Menu Utama">
+    <button type="button" class="nav-btn active" data-tab="beranda" onclick="openTab('beranda')">
+      <span class="nav-icon">🏠</span>
+      <span>Beranda</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="materi" onclick="openTab('materi')">
+      <span class="nav-icon">📚</span>
+      <span>Materi</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="lagu" onclick="openTab('lagu')">
+      <span class="nav-icon">🎵</span>
+      <span>Lagu</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="video" onclick="openTab('video')">
+      <span class="nav-icon">🎬</span>
+      <span>Video</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="lkpd" onclick="openTab('lkpd')">
+      <span class="nav-icon">✏️</span>
+      <span>LKPD</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="permainan" onclick="openTab('permainan')">
+      <span class="nav-icon">🎮</span>
+      <span>Permainan</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="pengembang" onclick="openTab('pengembang')">
+      <span class="nav-icon">👩‍🏫</span>
+      <span>Pengembang</span>
+    </button>
+  </nav>
+
+  <!-- 0. BERANDA -->
+  <section id="sec-beranda" class="section-panel active">
+    <div class="card card-sun">
+      <div class="hero-box">
+        <div>
+          <h2 class="hero-title">HALO TEMAN HEBAT! AYO KENAL MAKANAN SEHAT!</h2>
+          <p class="section-lead">
+            Makan makanan bergizi membuat tubuh kita kuat, pintar, ceria, dan tidak mudah sakit.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <button type="button" class="btn btn-green" onclick="speakText('Halo teman hebat! Ayo kita belajar mengenal makanan sehat agar tubuh kuat, pintar, dan ceria.')">
+              🔊 Dengarkan Sapaan
+            </button>
+            <button type="button" class="btn btn-orange" onclick="openTab('materi')">
+              📖 Mulai Belajar Materi
+            </button>
+            <button type="button" class="btn btn-pink" onclick="openTab('permainan')">
+              🎮 Main 10 Level Seru
+            </button>
+          </div>
+        </div>
+        <div class="hero-plate">
+          <div class="emojis-ring">🍚🐟🥦<br/>🍌🥛🍎</div>
+          <strong style="margin-top:8px; font-size:20px; color:var(--ink-green);">PIRING SEHATKU</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="section-title" style="font-size:24px;">PILIH KEGIATAN SERU HARI INI</h3>
+      <div class="quick-menu-grid">
+        <button type="button" class="btn btn-cream" onclick="openTab('materi')">📚 1. Mengenal Makanan</button>
+        <button type="button" class="btn btn-cream" onclick="openTab('lagu')">🎵 2. Nyanyi Lagu Sehat</button>
+        <button type="button" class="btn btn-cream" onclick="openTab('video')">🎬 3. Tonton Video YouTube</button>
+        <button type="button" class="btn btn-cream" onclick="openTab('lkpd')">✏️ 4. Kerjakan LKPD (1–6)</button>
+        <button type="button" class="btn btn-cream" onclick="openTab('permainan')">🎮 5. Main Game (10 Level)</button>
+        <button type="button" class="btn btn-cream" onclick="openTab('pengembang')">👩‍🏫 6. Profil Pengembang</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. MATERI -->
+  <section id="sec-materi" class="section-panel">
+    <div class="card card-mint">
+      <div class="section-title">
+        <span>MATERI 1: MENGENAL MAKANAN SEHAT</span>
+        <button type="button" class="btn btn-green btn-sm" onclick="readMateri1()">🔊 Baca Materi 1</button>
+      </div>
+      <ul class="materi-list">
+        <li class="materi-item">
+          <span>💪 Makanan sehat membuat tubuh kuat, pintar, dan tidak mudah sakit.</span>
+          <button type="button" class="btn btn-yellow btn-sm" onclick="speakText('Makanan sehat membuat tubuh kuat, pintar, dan tidak mudah sakit.')">🔊</button>
+        </li>
+        <li class="materi-item">
+          <span>⚡ Nasi, jagung, ubi: memberi tenaga.</span>
+          <button type="button" class="btn btn-yellow btn-sm" onclick="speakText('Nasi, jagung, dan ubi memberi tenaga untuk beraktivitas.')">🔊</button>
+        </li>
+        <li class="materi-item">
+          <span>🌱 Ikan, telur, tempe, tahu, ayam: membantu tubuh tumbuh.</span>
+          <button type="button" class="btn btn-yellow btn-sm" onclick="speakText('Ikan, telur, tempe, tahu, dan ayam membantu tubuh tumbuh besar.')">🔊</button>
+        </li>
+        <li class="materi-item">
+          <span>🛡️ Sayur dan buah: menjaga tubuh tetap sehat. Contoh: wortel, bayam, pisang, jeruk.</span>
+          <button type="button" class="btn btn-yellow btn-sm" onclick="speakText('Sayur dan buah menjaga tubuh tetap sehat. Contohnya wortel, bayam, pisang, dan jeruk.')">🔊</button>
+        </li>
+        <li class="materi-item">
+          <span>💧 Air putih: agar tubuh tidak haus dan tetap segar.</span>
+          <button type="button" class="btn btn-yellow btn-sm" onclick="speakText('Air putih diminum agar tubuh tidak haus dan tetap segar.')">🔊</button>
+        </li>
+      </ul>
+
+      <div class="food-chips" aria-label="Contoh Makanan Sehat">
+        <button type="button" class="food-chip" onclick="speakText('Nasi, memberi tenaga')">🍚 Nasi</button>
+        <button type="button" class="food-chip" onclick="speakText('Jagung, memberi tenaga')">🌽 Jagung</button>
+        <button type="button" class="food-chip" onclick="speakText('Ubi, memberi tenaga')">🍠 Ubi</button>
+        <button type="button" class="food-chip" onclick="speakText('Ikan, membantu tubuh tumbuh')">🐟 Ikan</button>
+        <button type="button" class="food-chip" onclick="speakText('Telur, membantu tubuh tumbuh')">🥚 Telur</button>
+        <button type="button" class="food-chip" onclick="speakText('Tempe, membantu tubuh tumbuh')">🟫 Tempe</button>
+        <button type="button" class="food-chip" onclick="speakText('Tahu, membantu tubuh tumbuh')">⬜ Tahu</button>
+        <button type="button" class="food-chip" onclick="speakText('Ayam, membantu tubuh tumbuh')">🍗 Ayam</button>
+        <button type="button" class="food-chip" onclick="speakText('Wortel, menjaga tubuh tetap sehat')">🥕 Wortel</button>
+        <button type="button" class="food-chip" onclick="speakText('Bayam, menjaga tubuh tetap sehat')">🥬 Bayam</button>
+        <button type="button" class="food-chip" onclick="speakText('Pisang, menjaga tubuh tetap sehat')">🍌 Pisang</button>
+        <button type="button" class="food-chip" onclick="speakText('Jeruk, menjaga tubuh tetap sehat')">🍊 Jeruk</button>
+        <button type="button" class="food-chip" onclick="speakText('Air putih, agar tubuh tidak haus dan segar')">💧 Air Putih</button>
+      </div>
+    </div>
+
+    <div class="card card-peach">
+      <div class="section-title">
+        <span>MATERI 2: MAKANAN SEHAT DAN KURANG SEHAT</span>
+        <button type="button" class="btn btn-orange btn-sm" onclick="readMateri2()">🔊 Baca Materi 2</button>
+      </div>
+
+      <div class="two-col">
+        <div class="card" style="margin-bottom:0; border-color:var(--btn-green-dark);">
+          <h3 style="margin:0 0 10px; font-size:24px; color:var(--ink-green);">✅ SEHAT</h3>
+          <p style="margin:0; font-size:22px; font-weight:800;">
+            🍎 Buah, 🥦 Sayur, 🐟 Ikan, 🥚 Telur, 🥛 Susu, 💧 Air putih.
+          </p>
+        </div>
+
+        <div class="card" style="margin-bottom:0; border-color:var(--btn-pink-dark);">
+          <h3 style="margin:0 0 10px; font-size:24px; color:var(--ink-berry);">⚠️ DIBATASI</h3>
+          <p style="margin:0; font-size:22px; font-weight:800;">
+            🍬 Permen, 🥔 Keripik, 🥤 Minuman manis, 🍤 Gorengan.
+          </p>
+        </div>
+      </div>
+
+      <div class="card card-sun" style="margin-top:16px; margin-bottom:0;">
+        <h3 style="margin:0 0 10px; font-size:24px; color:var(--ink-brown);">🌟 KEBIASAAN BAIK</h3>
+        <p style="margin:0; font-size:22px; font-weight:800;">
+          🧼 Cuci tangan, 🙏 Berdoa, 🪑 Makan sambil duduk, 🌅 Sarapan, dan 🪥 Sikat gigi sebelum tidur.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. LAGU -->
+  <section id="sec-lagu" class="section-panel">
+    <div class="card card-sun">
+      <div class="section-title">
+        <span>LAGU: "AYO MAKAN SAYUR BUAH" &amp; "AYO MAKAN SEHAT"</span>
+        <span style="font-size:19px; color:var(--ink-brown);">🎵 Lagu Video + Lirik Interaktif</span>
+      </div>
+
+      <div class="card" style="border-color:var(--btn-green-dark); margin:14px 0 18px;">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+          <div>
+            <strong style="font-size:23px; color:var(--ink-green);">🎶 Lagu dari Video ("Ayo Makan Sayur Buah")</strong>
+            <div style="font-size:17px; color:var(--ink-brown); font-weight:700;">
+              Letakkan file <code>video_1.mpeg</code> di folder yang sama dengan file HTML ini, atau pilih file video/audio lagu dari perangkat Anda.
+            </div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" class="btn btn-green btn-sm" onclick="playUploadedSong()">▶️ Putar Lagu Video</button>
+            <button type="button" class="btn btn-pink btn-sm" onclick="stopUploadedSong()">⏹️ Stop</button>
+            <label class="btn btn-yellow btn-sm" style="cursor:pointer;">
+              📂 Muat File Lagu
+              <input type="file" id="songFilePicker" accept="video/*,audio/*" style="display:none;" onchange="loadSongFromDevice(event)" />
+            </label>
+          </div>
+        </div>
+        <video id="uploadedSongMedia" controls playsinline preload="metadata" style="width:100%; max-height:260px; border-radius:14px; margin-top:12px;">
+          <source src="video_1.mpeg" type="video/mpeg" />
+          Browser Anda tidak mendukung pemutar media ini.
+        </video>
+      </div>
+
+      <p class="section-lead">
+        Tekan tombol <strong>Putar Nada &amp; Lirik</strong> untuk bernyanyi bersama sambil melihat baris yang tersorot!
+      </p>
+
+      <div style="display:flex; flex-wrap:wrap; gap:12px;">
+        <button type="button" class="btn btn-orange" id="btnPlaySong" onclick="startSong()">
+          ▶️ Putar Nada &amp; Lirik ("Ayo Makan Sehat")
+        </button>
+        <button type="button" class="btn btn-yellow" onclick="speakLyricsOnly()">
+          🔊 Bacakan Lirik Saja
+        </button>
+        <button type="button" class="btn btn-pink" onclick="stopSong()">
+          ⏹️ Hentikan Lagu
+        </button>
+      </div>
+
+      <div class="song-lyrics-box" id="lyricsContainer">
+        <div class="lyric-line" data-idx="0" onclick="speakText('Ada buah merah merona, apel manis segar terasa.')">1. Ada buah merah merona, apel manis segar terasa. 🍎</div>
+        <div class="lyric-line" data-idx="1" onclick="speakText('Makan buah setiap hari, tubuh sehat senyum berseri.')">2. Makan buah setiap hari, tubuh sehat senyum berseri. 😊</div>
+        <div class="lyric-line" data-idx="2" onclick="speakText('Ayo makan sayur buah agar tubuh jadi kuat.')">3. Ayo makan sayur buah agar tubuh jadi kuat. 💪🥦🍎</div>
+        <div class="lyric-line" data-idx="3" onclick="speakText('Sehat dan ceria selalu, itu yang aku mau.')">4. Sehat dan ceria selalu, itu yang aku mau. 🌟</div>
+        <div class="lyric-line" data-idx="4" onclick="speakText('Sayur hijau banyak gizi, bayam wortel yang kusukai.')">5. Sayur hijau banyak gizi, bayam wortel yang kusukai. 🥬🥕</div>
+        <div class="lyric-line" data-idx="5" onclick="speakText('Makan sehat takkan rugi, pintar dan aktif tiap hari.')">6. Makan sehat takkan rugi, pintar dan aktif tiap hari. 🧠⚡</div>
+        <div class="lyric-line" data-idx="6" onclick="speakText('Piringku warna-warni, ada nasi dan ikan, sayur bayam dan wortel, tempe tahu kumakan.')">7. Piringku warna-warni, ada nasi dan ikan, sayur bayam dan wortel, tempe tahu kumakan. 🍽️🍚🐟</div>
+        <div class="lyric-line" data-idx="7" onclick="speakText('Buah jeruk dan pisang, air putih kuminum, tubuhku sehat kuat, aku senang tersenyum.')">8. Buah jeruk dan pisang, air putih kuminum, tubuhku sehat kuat, aku senang tersenyum. 🍊🍌💧</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. VIDEO -->
+  <section id="sec-video" class="section-panel">
+    <div class="card card-mint">
+      <div class="section-title">
+        <span>VIDEO PEMBELAJARAN</span>
+        <button type="button" class="btn btn-green btn-sm" onclick="speakText('Pilih kartu video lalu tekan tombol tonton di YouTube untuk membuka video di tab baru.')">
+          🔊 Petunjuk Video
+        </button>
+      </div>
+      <p class="section-lead">
+        Klik <strong>Tonton di YouTube</strong> untuk membuka video di tab baru.
+      </p>
+
+      <div class="video-grid">
+        <div class="video-card">
+          <div>
+            <div class="video-thumb">🍎🍊🍌</div>
+            <h3 class="video-title" style="margin-top:12px;">Mengenal Buah dan Manfaatnya</h3>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" class="btn btn-yellow btn-sm" onclick="speakText('Mengenal Buah dan Manfaatnya')">🔊 Baca</button>
+            <a class="btn btn-orange btn-sm" href="https://youtu.be/g5k5rrzynwE" target="_blank" rel="noopener noreferrer">
+              ▶️ Tonton di YouTube
+            </a>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div>
+            <div class="video-thumb">🥦🥕🥬</div>
+            <h3 class="video-title" style="margin-top:12px;">Mengenal Sayuran dan Manfaatnya</h3>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" class="btn btn-yellow btn-sm" onclick="speakText('Mengenal Sayuran dan Manfaatnya')">🔊 Baca</button>
+            <a class="btn btn-orange btn-sm" href="https://youtu.be/o5tgZIQ0ufw" target="_blank" rel="noopener noreferrer">
+              ▶️ Tonton di YouTube
+            </a>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div>
+            <div class="video-thumb">💃🥗🎶</div>
+            <h3 class="video-title" style="margin-top:12px;">Gerak dan Lagu Makanan Sehat</h3>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" class="btn btn-yellow btn-sm" onclick="speakText('Gerak dan Lagu Makanan Sehat')">🔊 Baca</button>
+            <a class="btn btn-orange btn-sm" href="https://www.youtube.com/watch?v=q8uIT7_gSU0" target="_blank" rel="noopener noreferrer">
+              ▶️ Tonton di YouTube
+            </a>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div>
+            <div class="video-thumb">🌟😊🥛</div>
+            <h3 class="video-title" style="margin-top:12px;">Lagu Anak Sehat</h3>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" class="btn btn-yellow btn-sm" onclick="speakText('Lagu Anak Sehat')">🔊 Baca</button>
+            <a class="btn btn-orange btn-sm" href="https://www.youtube.com/watch?v=ouCVgAuuyFk" target="_blank" rel="noopener noreferrer">
+              ▶️ Tonton di YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. LKPD -->
+  <section id="sec-lkpd" class="section-panel">
+    <div class="card">
+      <div class="section-title">
+        <span>LEMBAR KERJA PESERTA DIDIK (LKPD 1–6)</span>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button type="button" class="btn btn-yellow btn-sm" onclick="readCurrentLkpd()">🔊 Baca LKPD</button>
+          <button type="button" class="btn btn-green btn-sm" onclick="window.print()">🖨️ Cetak LKPD</button>
+        </div>
+      </div>
+
+      <div class="lkpd-header-form">
+        <div class="field-group">
+          <label for="lkpdNama">✏️ Nama Anak:</label>
+          <input type="text" id="lkpdNama" placeholder="Tulis namamu di sini..." />
+        </div>
+        <div class="field-group">
+          <label for="lkpdKelas">🏫 Kelas:</label>
+          <input type="text" id="lkpdKelas" placeholder="Contoh: TK B / Kelompok B1" />
+        </div>
+      </div>
+
+      <div class="lkpd-tabs">
+        <button type="button" class="lkpd-tab-btn active" data-lkpd="1" onclick="switchLkpd(1)">LKPD 1: Lingkari</button>
+        <button type="button" class="lkpd-tab-btn" data-lkpd="2" onclick="switchLkpd(2)">LKPD 2: Pasangkan</button>
+        <button type="button" class="lkpd-tab-btn" data-lkpd="3" onclick="switchLkpd(3)">LKPD 3: Hitung Buah</button>
+        <button type="button" class="lkpd-tab-btn" data-lkpd="4" onclick="switchLkpd(4)">LKPD 4: Mewarnai</button>
+        <button type="button" class="lkpd-tab-btn" data-lkpd="5" onclick="switchLkpd(5)">LKPD 5: Piring Sehatku</button>
+        <button type="button" class="lkpd-tab-btn" data-lkpd="6" onclick="switchLkpd(6)">LKPD 6: Tebalkan Kata</button>
+      </div>
+
+      <div id="lkpd-sheet-1" class="lkpd-sheet active card card-mint" style="margin-bottom:0;">
+        <h3 style="margin:0 0 8px; font-size:24px;">LKPD 1: Lingkari Makanan Sehat dari 8 Gambar</h3>
+        <p style="margin:0 0 12px; font-weight:700;">Ketuk gambar makanan sehat untuk melingkarinya!</p>
+        <div class="selectable-grid" id="lkpd1Grid"></div>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:12px;">
+          <button type="button" class="btn btn-green" onclick="checkLkpd1()">✅ Periksa Jawaban</button>
+          <button type="button" class="btn btn-yellow" onclick="resetLkpd1()">🔄 Ulangi</button>
+        </div>
+        <div id="lkpd1Result" style="margin-top:12px; font-weight:800; font-size:21px;"></div>
+      </div>
+
+      <div id="lkpd-sheet-2" class="lkpd-sheet card card-peach" style="margin-bottom:0;">
+        <h3 style="margin:0 0 8px; font-size:24px;">LKPD 2: Pasangkan Makanan dengan Kelompoknya</h3>
+        <p style="margin:0 0 12px; font-weight:700;">Pilih pasangan yang tepat: <strong>Tenaga</strong>, <strong>Tumbuh</strong>, atau <strong>Sehat</strong>.</p>
+        <div id="lkpd2Rows"></div>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:14px;">
+          <button type="button" class="btn btn-green" onclick="checkLkpd2()">✅ Periksa Pasangan</button>
+          <button type="button" class="btn btn-yellow" onclick="resetLkpd2()">🔄 Ulangi</button>
+        </div>
+        <div id="lkpd2Result" style="margin-top:12px; font-weight:800; font-size:21px;"></div>
+      </div>
+
+      <div id="lkpd-sheet-3" class="lkpd-sheet card card-sun" style="margin-bottom:0;">
+        <h3 style="margin:0 0 8px; font-size:24px;">LKPD 3: Hitung Jumlah Buah (1–10) Lalu Pilih Angkanya</h3>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:12px;">
+          <button type="button" class="btn btn-orange btn-sm" onclick="generateLkpd3()">🎲 Soal Buah Baru</button>
+          <button type="button" class="btn btn-green btn-sm" onclick="speakText('Hitung semua gambar buah di kotak ini, lalu tekan angka yang sesuai.')">🔊 Baca Soal</button>
+        </div>
+        <div id="lkpd3Fruits" style="background:#FFFFFF; border:3px dashed var(--btn-orange); border-radius:20px; padding:18px; font-size:44px; text-align:center; min-height:95px;"></div>
+        <div class="selectable-grid" id="lkpd3Numbers" style="grid-template-columns: repeat(5, minmax(60px, 1fr)); margin-top:14px;"></div>
+        <div id="lkpd3Result" style="margin-top:12px; font-weight:800; font-size:21px;"></div>
+      </div>
+
+      <div id="lkpd-sheet-4" class="lkpd-sheet card card-mint" style="margin-bottom:0;">
+        <h3 style="margin:0 0 8px; font-size:24px;">LKPD 4: Warnai Gambar Wortel, Apel, dan Pisang</h3>
+        <p style="margin:0 0 10px; font-weight:700;">Pilih warna lalu usapkan jari atau mouse pada gambar di bawah ini!</p>
+        <div class="color-palette" id="lkpd4Palette">
+          <span style="font-weight:800;">Warna:</span>
+          <button type="button" class="swatch-btn selected" style="background:#FF7A00;" data-color="#FF7A00" title="Oranye Wortel"></button>
+          <button type="button" class="swatch-btn" style="background:#E63946;" data-color="#E63946" title="Merah Apel"></button>
+          <button type="button" class="swatch-btn" style="background:#FFD43B;" data-color="#FFD43B" title="Kuning Pisang"></button>
+          <button type="button" class="swatch-btn" style="background:#2ECC71;" data-color="#2ECC71" title="Hijau Daun"></button>
+          <button type="button" class="swatch-btn" style="background:#8B5A2B;" data-color="#8B5A2B" title="Cokelat"></button>
+          <button type="button" class="btn btn-yellow btn-sm" onclick="drawLkpd4Guides()">🔄 Bersihkan &amp; Ulangi</button>
+        </div>
+        <canvas id="lkpd4Canvas" class="draw-pad" width="760" height="280"></canvas>
+      </div>
+
+      <div id="lkpd-sheet-5" class="lkpd-sheet card card-peach" style="margin-bottom:0;">
+        <h3 style="margin:0 0 8px; font-size:24px;">LKPD 5: Susun "Piring Sehatku" dengan Menyeret Gambar ke Piring</h3>
+        <p style="margin:0 0 10px; font-weight:700;">
+          Seret (atau ketuk) makanan sehat ke dalam <strong>Piring Sehatku</strong>!
+        </p>
+        <div class="selectable-grid" id="lkpd5Items"></div>
+        <h4 style="margin:16px 0 6px; font-size:22px; color:var(--ink-green);">🍽️ Piring Sehatku:</h4>
+        <div id="lkpd5Plate" class="plate-dropzone" ondragover="event.preventDefault()" ondrop="handleLkpd5Drop(event)">
+          <span style="color:var(--ink-brown); font-weight:800;">Letakkan makanan sehat di sini...</span>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:14px;">
+          <button type="button" class="btn btn-green" onclick="checkLkpd5()">✅ Cek Piring Sehatku</button>
+          <button type="button" class="btn btn-yellow" onclick="resetLkpd5()">🔄 Kosongkan Piring</button>
+        </div>
+        <div id="lkpd5Result" style="margin-top:12px; font-weight:800; font-size:21px;"></div>
+      </div>
+
+      <div id="lkpd-sheet-6" class="lkpd-sheet card card-sun" style="margin-bottom:0;">
+        <h3 style="margin:0 0 8px; font-size:24px;">LKPD 6: Tebalkan Huruf Kata APEL, IKAN, SUSU</h3>
+        <p style="margin:0 0 12px; font-weight:700;">
+          Pilih kata lalu latih menebalkan huruf di papan tulis kecil di bawah!
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
+          <button type="button" class="btn btn-orange btn-sm" onclick="setTraceWord('APEL', '🍎')">🍎 APEL</button>
+          <button type="button" class="btn btn-orange btn-sm" onclick="setTraceWord('IKAN', '🐟')">🐟 IKAN</button>
+          <button type="button" class="btn btn-orange btn-sm" onclick="setTraceWord('SUSU', '🥛')">🥛 SUSU</button>
+          <button type="button" class="btn btn-yellow btn-sm" onclick="clearTraceCanvas()">🔄 Hapus Corethan</button>
+        </div>
+        <div class="trace-word-display" id="traceWordOut">APEL</div>
+        <canvas id="lkpd6Canvas" class="draw-pad" width="760" height="190"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PERMAINAN (10 LEVEL) -->
+  <section id="sec-permainan" class="section-panel">
+    <div class="card card-sun">
+      <div class="section-title">
+        <span>PERMAINAN SERU (10 LEVEL)</span>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button type="button" class="btn btn-green btn-sm" onclick="readCurrentLevel()">🔊 Baca Soal</button>
+          <button type="button" class="btn btn-orange btn-sm" onclick="replayCurrentLevel()">🔄 Ulangi Level</button>
+          <button type="button" class="btn btn-pink btn-sm" onclick="resetAllGames()">♻️ Reset Semua Level</button>
+        </div>
+      </div>
+
+      <div class="level-map" id="levelMap"></div>
+
+      <div class="game-arena" id="gameArena"></div>
+
+      <div class="feedback-banner" id="gameFeedback">
+        <span id="gameFeedbackText"></span>
+        <button type="button" class="btn btn-green btn-sm" id="btnNextLevel" style="display:none;" onclick="goNextLevel()">
+          Lanjut Level ➡️
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PENGEMBANG -->
+  <section id="sec-pengembang" class="section-panel">
+    <div class="dev-card">
+      <div class="section-title">
+        <span>HALAMAN AKHIR: PENGEMBANG</span>
+        <button type="button" class="btn btn-green btn-sm" onclick="readDeveloperInfo()">🔊 Baca Info Pengembang</button>
+      </div>
+      <p class="section-lead">
+        Media pembelajaran digital interaktif bertema <strong>Makanan Sehat</strong> untuk anak usia 5–6 tahun.
+      </p>
+      <table class="dev-table">
+        <tr>
+          <td>Nama</td>
+          <td>Aulia Nimas Nawangsih</td>
+        </tr>
+        <tr>
+          <td>NIM</td>
+          <td>23010684033</td>
+        </tr>
+        <tr>
+          <td>Kelas</td>
+          <td>2023B</td>
+        </tr>
+        <tr>
+          <td>Supervisor</td>
+          <td>Fatiha Khoirotunnisa Elfahmi, M.Ed., M.Pd.</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+</div>
+
+<script>
+  const STATE = {
+    activeTab: 'beranda',
+    activeLkpd: 1,
+    stars: 0,
+    unlockedLevel: 1,
+    currentLevel: 1,
+    songTimer: null,
+    songLine: 0,
+    audioCtx: null
+  };
+
+  function updateStarDisplay() {
+    document.getElementById('starCount').textContent = STATE.stars;
+  }
+
+  function addStars(n) {
+    STATE.stars += n;
+    updateStarDisplay();
+    playTone(587.33, 0.14, 'triangle');
+    setTimeout(() => playTone(880, 0.22, 'triangle'), 130);
+  }
+
+  function speakText(text) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'id-ID';
+    utter.rate = 0.94;
+    utter.pitch = 1.12;
+    const voices = window.speechSynthesis.getVoices();
+    const idVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('id'));
+    if (idVoice) utter.voice = idVoice;
+    window.speechSynthesis.speak(utter);
+  }
+
+  function stopVoice() {
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+    }
+  }
+
+  function getAudioCtx() {
+    if (!STATE.audioCtx) {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (Ctx) STATE.audioCtx = new Ctx();
+    }
+    if (STATE.audioCtx && STATE.audioCtx.state === 'suspended') {
+      STATE.audioCtx.resume();
+    }
+    return STATE.audioCtx;
+  }
+
+  function playTone(freq, duration = 0.28, type = 'sine', volume = 0.14) {
+    const ctx = getAudioCtx();
+    if (!ctx) return;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, ctx.currentTime);
+    gain.gain.setValueAtTime(volume, ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start();
+    osc.stop(ctx.currentTime + duration);
+  }
+
+  function playUploadedSong() {
+    stopSong();
+    const media = document.getElementById('uploadedSongMedia');
+    if (media) {
+      media.play().catch(() => {});
+    }
+  }
+
+  function stopUploadedSong() {
+    const media = document.getElementById('uploadedSongMedia');
+    if (media) {
+      media.pause();
+      media.currentTime = 0;
+    }
+  }
+
+  function loadSongFromDevice(event) {
+    const file = event.target.files && event.target.files[0];
+    if (!file) return;
+    const media = document.getElementById('uploadedSongMedia');
+    if (media) {
+      media.src = URL.createObjectURL(file);
+      media.play().catch(() => {});
+    }
+  }
+
+  function stopAllAudio() {
+    stopVoice();
+    stopSong();
+    stopUploadedSong();
+  }
+
+  function openTab(tabName) {
+    stopAllAudio();
+    STATE.activeTab = tabName;
+    document.querySelectorAll('.nav-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.tab === tabName);
+    });
+    document.querySelectorAll('.section-panel').forEach(sec => {
+      sec.classList.remove('active');
+    });
+    const target = document.getElementById('sec-' + tabName);
+    if (target) target.classList.add('active');
+    if (tabName === 'lkpd') {
+      setTimeout(setupCanvases, 60);
+    }
+    if (tabName === 'permainan') {
+      renderLevelMap();
+      renderLevel(STATE.currentLevel);
+    }
+  }
+
+  function readActiveSection() {
+    switch (STATE.activeTab) {
+      case 'beranda':
+        speakText('Halo teman hebat! Ayo kita belajar mengenal makanan sehat agar tubuh kuat, pintar, dan tidak mudah sakit.');
+        break;
+      case 'materi':
+        readMateri1();
+        break;
+      case 'lagu':
+        speakLyricsOnly();
+        break;
+      case 'video':
+        speakText('Ada empat video pembelajaran seru tentang buah, sayur, dan lagu makanan sehat. Tekan tombol tonton di YouTube untuk membukanya.');
+        break;
+      case 'lkpd':
+        readCurrentLkpd();
+        break;
+      case 'permainan':
+        readCurrentLevel();
+        break;
+      case 'pengembang':
+        readDeveloperInfo();
+        break;
+    }
+  }
+
+  function readMateri1() {
+    speakText(
+      'Materi 1: Mengenal makanan sehat. Makanan sehat membuat tubuh kuat, pintar, dan tidak mudah sakit. ' +
+      'Nasi, jagung, dan ubi memberi tenaga. Ikan, telur, tempe, tahu, dan ayam membantu tubuh tumbuh. ' +
+      'Sayur dan buah menjaga tubuh tetap sehat, contohnya wortel, bayam, pisang, dan jeruk. ' +
+      'Air putih diminum agar tubuh tidak haus dan tetap segar.'
+    );
+  }
+
+  function readMateri2() {
+    speakText(
+      'Materi 2: Makanan sehat dan kurang sehat. Makanan sehat terdiri dari buah, sayur, ikan, telur, susu, dan air putih. ' +
+      'Makanan yang dibatasi adalah permen, keripik, minuman manis, dan gorengan. ' +
+      'Kebiasaan baiknya adalah cuci tangan, berdoa, makan sambil duduk, sarapan, dan sikat gigi sebelum tidur.'
+    );
+  }
+
+  const SONG_LINES = [
+    'Ada buah merah merona, apel manis segar terasa.',
+    'Makan buah setiap hari, tubuh sehat senyum berseri.',
+    'Ayo makan sayur buah agar tubuh jadi kuat.',
+    'Sehat dan ceria selalu, itu yang aku mau.',
+    'Sayur hijau banyak gizi, bayam wortel yang kusukai.',
+    'Makan sehat takkan rugi, pintar dan aktif tiap hari.',
+    'Piringku warna-warni, ada nasi dan ikan, sayur bayam dan wortel, tempe tahu kumakan.',
+    'Buah jeruk dan pisang, air putih kuminum, tubuhku sehat kuat, aku senang tersenyum.'
+  ];
+
+  const MELODY_PATTERNS = [
+    [392.00, 392.00, 523.25, 659.25],
+    [587.33, 523.25, 493.88, 523.25],
+    [392.00, 392.00, 523.25, 659.25],
+    [587.33, 523.25, 440.00, 392.00],
+    [392.00, 440.00, 493.88, 523.25],
+    [587.33, 523.25, 493.88, 523.25],
+    [392.00, 523.25, 659.25, 587.33],
+    [523.25, 523.25, 523.25, 523.25]
+  ];
+
+  function highlightLyricLine(idx) {
+    document.querySelectorAll('.lyric-line').forEach(el => {
+      el.classList.toggle('active-line', Number(el.dataset.idx) === idx);
+    });
+  }
+
+  function playLineMelody(lineIdx) {
+    const notes = MELODY_PATTERNS[lineIdx % MELODY_PATTERNS.length];
+    notes.forEach((freq, i) => {
+      setTimeout(() => playTone(freq, 0.34, 'triangle', 0.14), i * 360);
+    });
+  }
+
+  function speakLyricsOnly() {
+    stopSong();
+    SONG_LINES.forEach((line, idx) => {
+      setTimeout(() => {
+        highlightLyricLine(idx);
+        speakText(line);
+      }, idx * 2500);
+    });
+    setTimeout(() => highlightLyricLine(-1), SONG_LINES.length * 2500);
+  }
+
+  function startSong() {
+    stopUploadedSong();
+    stopSong();
+    STATE.songLine = 0;
+
+    function runStep() {
+      if (STATE.songLine >= SONG_LINES.length) {
+        stopSong();
+        return;
+      }
+      const idx = STATE.songLine;
+      highlightLyricLine(idx);
+      playLineMelody(idx);
+      speakText(SONG_LINES[idx]);
+      STATE.songLine++;
+      STATE.songTimer = setTimeout(runStep, 2500);
+    }
+
+    runStep();
+  }
+
+  function stopSong() {
+    if (STATE.songTimer) {
+      clearTimeout(STATE.songTimer);
+      STATE.songTimer = null;
+    }
+    stopVoice();
+    highlightLyricLine(-1);
+  }
+
+  function switchLkpd(num) {
+    STATE.activeLkpd = num;
+    document.querySelectorAll('.lkpd-tab-btn').forEach(b => {
+      b.classList.toggle('active', Number(b.dataset.lkpd) === num);
+    });
+    document.querySelectorAll('.lkpd-sheet').forEach(s => {
+      s.classList.remove('active');
+    });
+    const sheet = document.getElementById('lkpd-sheet-' + num);
+    if (sheet) sheet.classList.add('active');
+    if (num === 4 || num === 6) {
+      setTimeout(setupCanvases, 50);
+    }
+  }
+
+  function readCurrentLkpd() {
+    const prompts = {
+      1: 'LKPD 1: Lingkari makanan sehat dari delapan gambar yang tersedia.',
+      2: 'LKPD 2: Pasangkan makanan dengan kelompoknya: tenaga, tumbuh, atau sehat.',
+      3: 'LKPD 3: Hitung jumlah buah dari satu sampai sepuluh, lalu pilih angkanya.',
+      4: 'LKPD 4: Warnai gambar wortel, apel, dan pisang dengan warna yang ceria.',
+      5: 'LKPD 5: Susun Piring Sehatku dengan menyeret atau mengetuk makanan sehat ke piring.',
+      6: 'LKPD 6: Tebalkan huruf kata Apel, Ikan, dan Susu.'
+    };
+    speakText(prompts[STATE.activeLkpd] || 'Silakan kerjakan LKPD.');
+  }
+
+  const LKPD1_ITEMS = [
+    { id: 'apel', label: 'Apel', emoji: '🍎', healthy: true },
+    { id: 'permen', label: 'Permen', emoji: '🍬', healthy: false },
+    { id: 'wortel', label: 'Wortel', emoji: '🥕', healthy: true },
+    { id: 'keripik', label: 'Keripik', emoji: '🥔', healthy: false },
+    { id: 'ikan', label: 'Ikan', emoji: '🐟', healthy: true },
+    { id: 'minuman', label: 'Minuman Manis', emoji: '🥤', healthy: false },
+    { id: 'pisang', label: 'Pisang', emoji: '🍌', healthy: true },
+    { id: 'gorengan', label: 'Gorengan', emoji: '🍤', healthy: false }
+  ];
+
+  function renderLkpd1() {
+    const grid = document.getElementById('lkpd1Grid');
+    grid.innerHTML = '';
+    LKPD1_ITEMS.forEach(item => {
+      const tile = document.createElement('div');
+      tile.className = 'choice-tile';
+      tile.dataset.id = item.id;
+      tile.innerHTML = `<span class="big-emoji">${item.emoji}</span><span>${item.label}</span>`;
+      tile.onclick = () => {
+        tile.classList.toggle('circled');
+        tile.classList.remove('wrong-mark');
+        speakText(item.label);
+      };
+      grid.appendChild(tile);
+    });
+    document.getElementById('lkpd1Result').textContent = '';
+  }
+
+  function checkLkpd1() {
+    const tiles = document.querySelectorAll('#lkpd1Grid .choice-tile');
+    let allCorrect = true;
+    tiles.forEach(tile => {
+      const item = LKPD1_ITEMS.find(x => x.id === tile.dataset.id);
+      const isCircled = tile.classList.contains('circled');
+      tile.classList.remove('wrong-mark');
+      if (item.healthy && !isCircled) {
+        allCorrect = false;
+      } else if (!item.healthy && isCircled) {
+        allCorrect = false;
+        tile.classList.add('wrong-mark');
+      }
+    });
+    const res = document.getElementById('lkpd1Result');
+    if (allCorrect) {
+      res.style.color = 'var(--ink-green)';
+      res.textContent = '🌟 Hebat! Semua makanan sehat sudah dilingkari dengan tepat!';
+      addStars(1);
+      speakText('Hebat! Semua makanan sehat sudah dilingkari dengan tepat!');
+    } else {
+      res.style.color = 'var(--ink-orange)';
+      res.textContent = '💪 Ayo coba lagi! Lingkari hanya apel, wortel, ikan, dan pisang.';
+      speakText('Ayo coba lagi! Lingkari hanya makanan sehat.');
+    }
+  }
+
+  function resetLkpd1() {
+    renderLkpd1();
+  }
+
+  const LKPD2_PAIRS = [
+    { food: '🍚 Nasi dan Jagung', answer: 'tenaga' },
+    { food: '🐟 Ikan dan Telur', answer: 'tumbuh' },
+    { food: '🥦 Bayam dan Jeruk', answer: 'sehat' }
+  ];
+
+  function renderLkpd2() {
+    const wrap = document.getElementById('lkpd2Rows');
+    wrap.innerHTML = '';
+    LKPD2_PAIRS.forEach((row, idx) => {
+      const div = document.createElement('div');
+      div.className = 'lkpd-row-match';
+      div.innerHTML = `
+        <span style="font-size:22px; font-weight:800;">${row.food}</span>
+        <select id="lkpd2-sel-${idx}">
+          <option value="">-- Pilih Kelompok --</option>
+          <option value="tenaga">⚡ Tenaga</option>
+          <option value="tumbuh">🌱 Tumbuh</option>
+          <option value="sehat">🛡️ Sehat</option>
+        </select>
+      `;
+      wrap.appendChild(div);
+    });
+    document.getElementById('lkpd2Result').textContent = '';
+  }
+
+  function checkLkpd2() {
+    let benar = 0;
+    LKPD2_PAIRS.forEach((row, idx) => {
+      const val = document.getElementById('lkpd2-sel-' + idx).value;
+      if (val === row.answer) benar++;
+    });
+    const res = document.getElementById('lkpd2Result');
+    if (benar === LKPD2_PAIRS.length) {
+      res.style.color = 'var(--ink-green)';
+      res.textContent = '🌟 Pintar sekali! Semua makanan sudah dipasangkan dengan benar!';
+      addStars(1);
+      speakText('Pintar sekali! Semua makanan sudah dipasangkan dengan benar!');
+    } else {
+      res.style.color = 'var(--ink-orange)';
+      res.textContent = `💪 Benar ${benar} dari ${LKPD2_PAIRS.length}. Yuk periksa lagi pilihanmu!`;
+      speakText('Yuk periksa lagi pasangan makanannya.');
+    }
+  }
+
+  function resetLkpd2() {
+    renderLkpd2();
+  }
+
+  let lkpd3Target = 5;
+  const FRUIT_EMOJIS = ['🍎', '🍌', '🍊', '🍓', '🍉', '🍇'];
+
+  function generateLkpd3() {
+    lkpd3Target = Math.floor(Math.random() * 10) + 1;
+    const fEmoji = FRUIT_EMOJIS[Math.floor(Math.random() * FRUIT_EMOJIS.length)];
+    const box = document.getElementById('lkpd3Fruits');
+    box.innerHTML = Array(lkpd3Target).fill(`<span style="margin:0 4px;">${fEmoji}</span>`).join('');
+
+    const numGrid = document.getElementById('lkpd3Numbers');
+    numGrid.innerHTML = '';
+    for (let n = 1; n <= 10; n++) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'choice-tile';
+      btn.style.fontSize = '26px';
+      btn.textContent = n;
+      btn.onclick = () => {
+        const res = document.getElementById('lkpd3Result');
+        if (n === lkpd3Target) {
+          btn.classList.add('circled');
+          res.style.color = 'var(--ink-green)';
+          res.textContent = `🌟 Tepat! Jumlah buahnya ada ${n}!`;
+          addStars(1);
+          speakText(`Tepat! Jumlah buahnya ada ${n}.`);
+        } else {
+          btn.classList.add('wrong-mark');
+          res.style.color = 'var(--ink-orange)';
+          res.textContent = `💪 Itu angka ${n}. Ayo hitung lagi pelan-pelan ya!`;
+          speakText(`Itu angka ${n}. Ayo hitung lagi ya.`);
+        }
+      };
+      numGrid.appendChild(btn);
+    }
+    document.getElementById('lkpd3Result').textContent = '';
+  }
+
+  let currentColor = '#FF7A00';
+
+  function bindDrawingCanvas(canvas, getColorFn, lineWidth) {
+    if (!canvas || canvas.dataset.bound === '1') return;
+    canvas.dataset.bound = '1';
+    const ctx = canvas.getContext('2d');
+    let drawing = false;
+
+    function getPos(e) {
+      const rect = canvas.getBoundingClientRect();
+      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+      const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+      const scaleX = canvas.width / rect.width;
+      const scaleY = canvas.height / rect.height;
+      return {
+        x: (clientX - rect.left) * scaleX,
+        y: (clientY - rect.top) * scaleY
+      };
+    }
+
+    function startDraw(e) {
+      e.preventDefault();
+      drawing = true;
+      const p = getPos(e);
+      ctx.beginPath();
+      ctx.moveTo(p.x, p.y);
+    }
+
+    function moveDraw(e) {
+      if (!drawing) return;
+      e.preventDefault();
+      const p = getPos(e);
+      ctx.strokeStyle = getColorFn();
+      ctx.lineWidth = lineWidth;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.lineTo(p.x, p.y);
+      ctx.stroke();
+    }
+
+    function endDraw() {
+      drawing = false;
+      ctx.beginPath();
+    }
+
+    canvas.addEventListener('mousedown', startDraw);
+    canvas.addEventListener('mousemove', moveDraw);
+    window.addEventListener('mouseup', endDraw);
+
+    canvas.addEventListener('touchstart', startDraw, { passive: false });
+    canvas.addEventListener('touchmove', moveDraw, { passive: false });
+    window.addEventListener('touchend', endDraw);
+  }
+
+  function drawLkpd4Guides() {
+    const canvas = document.getElementById('lkpd4Canvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    ctx.save();
+    ctx.strokeStyle = '#8C7A6B';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(95, 95);
+    ctx.lineTo(185, 130);
+    ctx.lineTo(105, 225);
+    ctx.closePath();
+    ctx.stroke();
+    ctx.strokeStyle = '#2E8B57';
+    ctx.beginPath();
+    ctx.moveTo(185, 130);
+    ctx.lineTo(220, 95);
+    ctx.moveTo(185, 130);
+    ctx.lineTo(228, 128);
+    ctx.stroke();
+    ctx.fillStyle = '#5C4738';
+    ctx.font = 'bold 20px Arial';
+    ctx.fillText('Wortel', 110, 255);
+
+    ctx.strokeStyle = '#8C7A6B';
+    ctx.beginPath();
+    ctx.arc(380, 155, 58, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(380, 97);
+    ctx.lineTo(385, 74);
+    ctx.stroke();
+    ctx.fillText('Apel', 355, 255);
+
+    ctx.beginPath();
+    ctx.arc(590, 115, 95, 0.25 * Math.PI, 0.78 * Math.PI);
+    ctx.stroke();
+    ctx.fillText('Pisang', 575, 255);
+    ctx.restore();
+  }
+
+  function setTraceWord(word, emoji) {
+    document.getElementById('traceWordOut').textContent = word;
+    speakText(`${word}. Ayo tebalkan huruf kata ${word}!`);
+    clearTraceCanvas();
+  }
+
+  function clearTraceCanvas() {
+    const canvas = document.getElementById('lkpd6Canvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+
+  function setupCanvases() {
+    document.querySelectorAll('#lkpd4Palette .swatch-btn').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('#lkpd4Palette .swatch-btn').forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        currentColor = btn.dataset.color;
+      };
+    });
+    const c4 = document.getElementById('lkpd4Canvas');
+    if (c4) {
+      bindDrawingCanvas(c4, () => currentColor, 18);
+      if (!c4.dataset.init) {
+        drawLkpd4Guides();
+        c4.dataset.init = '1';
+      }
+    }
+    const c6 = document.getElementById('lkpd6Canvas');
+    if (c6) {
+      bindDrawingCanvas(c6, () => '#2B2623', 10);
+    }
+  }
+
+  const LKPD5_OPTIONS = [
+    { id: 'nasi', name: 'Nasi', emoji: '🍚', healthy: true },
+    { id: 'ikan', name: 'Ikan', emoji: '🐟', healthy: true },
+    { id: 'brokoli', name: 'Brokoli', emoji: '🥦', healthy: true },
+    { id: 'pisang', name: 'Pisang', emoji: '🍌', healthy: true },
+    { id: 'permen', name: 'Permen', emoji: '🍬', healthy: false },
+    { id: 'keripik', name: 'Keripik', emoji: '🥔', healthy: false }
+  ];
+  let lkpd5PlateList = [];
+
+  function renderLkpd5() {
+    const container = document.getElementById('lkpd5Items');
+    container.innerHTML = '';
+    LKPD5_OPTIONS.forEach(item => {
+      const el = document.createElement('div');
+      el.className = 'choice-tile';
+      el.draggable = true;
+      el.innerHTML = `<span class="big-emoji">${item.emoji}</span><span>${item.name}</span>`;
+      el.ondragstart = e => {
+        e.dataTransfer.setData('text/plain', item.id);
+      };
+      el.onclick = () => {
+        addToLkpd5Plate(item.id);
+      };
+      container.appendChild(el);
+    });
+    resetLkpd5();
+  }
+
+  function handleLkpd5Drop(e) {
+    e.preventDefault();
+    const id = e.dataTransfer.getData('text/plain');
+    if (id) addToLkpd5Plate(id);
+  }
+
+  function addToLkpd5Plate(id) {
+    const item = LKPD5_OPTIONS.find(x => x.id === id);
+    if (!item) return;
+    if (!lkpd5PlateList.some(x => x.id === id)) {
+      lkpd5PlateList.push(item);
+      speakText(item.name);
+      drawLkpd5Plate();
+    }
+  }
+
+  function drawLkpd5Plate() {
+    const plate = document.getElementById('lkpd5Plate');
+    if (lkpd5PlateList.length === 0) {
+      plate.innerHTML = '<span style="color:var(--ink-brown); font-weight:800;">Letakkan makanan sehat di sini...</span>';
+      return;
+    }
+    plate.innerHTML = lkpd5PlateList.map(it =>
+      `<span class="food-chip" style="cursor:default;">${it.emoji} ${it.name}</span>`
+    ).join('');
+  }
+
+  function checkLkpd5() {
+    const res = document.getElementById('lkpd5Result');
+    const hasUnhealthy = lkpd5PlateList.some(x => !x.healthy);
+    const healthyCount = lkpd5PlateList.filter(x => x.healthy).length;
+    if (!hasUnhealthy && healthyCount >= 3) {
+      res.style.color = 'var(--ink-green)';
+      res.textContent = '🌟 Keren! Piring Sehatmu sudah berisi makanan sehat!';
+      addStars(1);
+      speakText('Keren! Piring Sehatmu sudah berisi makanan sehat!');
+    } else {
+      res.style.color = 'var(--ink-orange)';
+      res.textContent = '💪 Pilih minimal 3 makanan sehat dan hindari permen atau keripik ya!';
+      speakText('Pilih makanan sehat dan hindari permen atau keripik ya.');
+    }
+  }
+
+  function resetLkpd5() {
+    lkpd5PlateList = [];
+    drawLkpd5Plate();
+    document.getElementById('lkpd5Result').textContent = '';
+  }
+
+  const LEVEL_INFO = {
+    1: { tier: 'Mudah', title: '1. Pilih gambar apel.' },
+    2: { tier: 'Mudah', title: '2. Pilih semua buah.' },
+    3: { tier: 'Mudah', title: '3. Pilih semua sayur.' },
+    4: { tier: 'Sedang', title: '4. Pisahkan makanan sehat dan kurang sehat.' },
+    5: { tier: 'Sedang', title: '5. Hitung wortel.' },
+    6: { tier: 'Sedang', title: '6. Cocokkan nama dengan gambar.' },
+    7: { tier: 'Sedang', title: '7. Kartu memori 4 pasang.' },
+    8: { tier: 'Sulit', title: '8. Kelompokkan makanan: tenaga, tumbuh, sehat.' },
+    9: { tier: 'Sulit', title: '9. Lanjutkan pola buah dan sayur.' },
+    10: { tier: 'Sulit', title: '10. Susun piring berisi makanan pokok, lauk, sayur, buah, dan air putih.' }
+  };
+
+  let memFlipped = [];
+  let memMatched = 0;
+  let memLocked = false;
+
+  function renderLevelMap() {
+    const map = document.getElementById('levelMap');
+    map.innerHTML = '';
+    for (let lv = 1; lv <= 10; lv++) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'level-pill';
+      const isDone = lv < STATE.unlockedLevel;
+      const isCurrent = lv === STATE.currentLevel;
+      const isLocked = lv > STATE.unlockedLevel;
+
+      if (isLocked) {
+        btn.classList.add('locked');
+        btn.disabled = true;
+        btn.innerHTML = `🔒 Lv ${lv}`;
+      } else {
+        if (isDone) btn.classList.add('done');
+        if (isCurrent) btn.classList.add('current');
+        btn.innerHTML = `${isDone ? '⭐' : '🎮'} Lv ${lv}`;
+        btn.onclick = () => {
+          STATE.currentLevel = lv;
+          renderLevelMap();
+          renderLevel(lv);
+        };
+      }
+      map.appendChild(btn);
+    }
+  }
+
+  function hideFeedback() {
+    const fb = document.getElementById('gameFeedback');
+    fb.classList.remove('show', 'feedback-ok', 'feedback-retry');
+    document.getElementById('btnNextLevel').style.display = 'none';
+  }
+
+  function showSuccess(msg) {
+    const fb = document.getElementById('gameFeedback');
+    fb.className = 'feedback-banner show feedback-ok';
+    document.getElementById('gameFeedbackText').textContent = msg;
+    if (STATE.currentLevel < 10) {
+      if (STATE.unlockedLevel <= STATE.currentLevel) {
+        STATE.unlockedLevel = STATE.currentLevel + 1;
+      }
+      document.getElementById('btnNextLevel').style.display = 'inline-flex';
+    } else {
+      document.getElementById('btnNextLevel').style.display = 'none';
+    }
+    addStars(1);
+    speakText(msg);
+    renderLevelMap();
+  }
+
+  function showEncouragement(msg) {
+    const fb = document.getElementById('gameFeedback');
+    fb.className = 'feedback-banner show feedback-retry';
+    document.getElementById('gameFeedbackText').textContent = msg;
+    document.getElementById('btnNextLevel').style.display = 'none';
+    playTone(240, 0.22, 'sawtooth', 0.08);
+    speakText(msg);
+  }
+
+  function goNextLevel() {
+    if (STATE.currentLevel < 10) {
+      STATE.currentLevel++;
+      renderLevelMap();
+      renderLevel(STATE.currentLevel);
+    }
+  }
+
+  function replayCurrentLevel() {
+    renderLevel(STATE.currentLevel);
+  }
+
+  function resetAllGames() {
+    STATE.unlockedLevel = 1;
+    STATE.currentLevel = 1;
+    renderLevelMap();
+    renderLevel(1);
+    speakText('Permainan diulang dari level 1.');
+  }
+
+  function readCurrentLevel() {
+    const info = LEVEL_INFO[STATE.currentLevel];
+    if (info) speakText(`Level ${STATE.currentLevel}, tingkat ${info.tier}. ${info.title}`);
+  }
+
+  function renderLevel(lv) {
+    hideFeedback();
+    const arena = document.getElementById('gameArena');
+    const info = LEVEL_INFO[lv];
+
+    if (lv === 1) {
+      const items = [
+        { emoji: '🍎', name: 'Apel', ok: true },
+        { emoji: '🥕', name: 'Wortel', ok: false },
+        { emoji: '🍌', name: 'Pisang', ok: false },
+        { emoji: '🐟', name: 'Ikan', ok: false }
+      ];
+      arena.innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:25px;">Level 1 (${info.tier}): Pilih gambar apel.</h3>
+        <div class="selectable-grid" id="g1Grid"></div>
+      `;
+      const g = document.getElementById('g1Grid');
+      items.forEach(it => {
+        const d = document.createElement('div');
+        d.className = 'choice-tile';
+        d.innerHTML = `<span class="big-emoji">${it.emoji}</span><span>${it.name}</span>`;
+        d.onclick = () => {
+          if (it.ok) {
+            d.classList.add('circled');
+            showSuccess('Hebat sekali! Itu adalah buah apel!');
+          } else {
+            d.classList.add('wrong-mark');
+            showEncouragement(`Itu ${it.name}. Ayo semangat, coba cari gambar apel ya!`);
+          }
+        };
+        g.appendChild(d);
+      });
+    } else if (lv === 2) {
+      const items = [
+        { emoji: '🍌', name: 'Pisang', isFruit: true },
+        { emoji: '🥕', name: 'Wortel', isFruit: false },
+        { emoji: '🍊', name: 'Jeruk', isFruit: true },
+        { emoji: '🐟', name: 'Ikan', isFruit: false },
+        { emoji: '🍓', name: 'Stroberi', isFruit: true },
+        { emoji: '🍚', name: 'Nasi', isFruit: false }
+      ];
+      arena.innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:25px;">Level 2 (${info.tier}): Pilih semua buah.</h3>
+        <div class="selectable-grid" id="g2Grid"></div>
+        <button type="button" class="btn btn-green" style="margin-top:14px;" id="g2Check">✅ Cek Jawaban</button>
+      `;
+      const g = document.getElementById('g2Grid');
+      items.forEach((it, idx) => {
+        const d = document.createElement('div');
+        d.className = 'choice-tile';
+        d.dataset.idx = idx;
+        d.innerHTML = `<span class="big-emoji">${it.emoji}</span><span>${it.name}</span>`;
+        d.onclick = () => {
+          d.classList.toggle('circled');
+          d.classList.remove('wrong-mark');
+          speakText(it.name);
+        };
+        g.appendChild(d);
+      });
+      document.getElementById('g2Check').onclick = () => {
+        const tiles = g.querySelectorAll('.choice-tile');
+        let ok = true;
+        tiles.forEach(t => {
+          const item = items[Number(t.dataset.idx)];
+          const picked = t.classList.contains('circled');
+          if (item.isFruit !== picked) ok = false;
+          if (!item.isFruit && picked) t.classList.add('wrong-mark');
+        });
+        if (ok) showSuccess('Luar biasa! Semua buah sudah kamu pilih!');
+        else showEncouragement('Semangat! Pilih pisang, jeruk, dan stroberi saja ya!');
+      };
+    } else if (lv === 3) {
+      const items = [
+        { emoji: '🥕', name: 'Wortel', isVeg: true },
+        { emoji: '🍎', name: 'Apel', isVeg: false },
+        { emoji: '🥬', name: 'Bayam', isVeg: true },
+        { emoji: '🍌', name: 'Pisang', isVeg: false },
+        { emoji: '🥦', name: 'Brokoli', isVeg: true },
+        { emoji: '🍬', name: 'Permen', isVeg: false }
+      ];
+      arena.innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:25px;">Level 3 (${info.tier}): Pilih semua sayur.</h3>
+        <div class="selectable-grid" id="g3Grid"></div>
+        <button type="button" class="btn btn-green" style="margin-top:14px;" id="g3Check">✅ Cek Jawaban</button>
+      `;
+      const g = document.getElementById('g3Grid');
+      items.forEach((it, idx) => {
+        const d = document.createElement('div');
+        d.className = 'choice-tile';
+        d.dataset.idx = idx;
+        d.innerHTML = `<span class="big-emoji">${it.emoji}</span><span>${it.name}</span>`;
+        d.onclick = () => {
+          d.classList.toggle('circled');
+          d.classList.remove('wrong-mark');
+          speakText(it.name);
+        };
+        g.appendChild(d);
+      });
+      document.getElementById('g3Check').onclick = () => {
+        const tiles = g.querySelectorAll('.choice-tile');
+        let ok = true;
+        tiles.forEach(t => {
+          const item = items[Number(t.dataset.idx)];
+          const picked = t.classList.contains('circled');
+          if (item.isVeg !== picked) ok = false;
+          if (!item.isVeg && picked) t.classList.add('wrong-mark');
+        });
+        if (ok) showSuccess('Hebat! Wortel, bayam, dan brokoli adalah sayur sehat!');
+        else showEncouragement('Ayo coba lagi! Pilih wortel, bayam, dan brokoli ya!');
+      };
+    } else if (lv === 4) {
+      const list = [
+        { name: '🥛 Susu', cat: 'sehat' },
+        { name: '🍬 Permen', cat: 'kurang' },
+        { name: '🐟 Ikan', cat: 'sehat' },
+        { name: '🥔 Keripik', cat: 'kurang' }
+      ];
+      arena.innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:25px;">Level 4 (${info.tier}): Pisahkan makanan sehat dan kurang sehat.</h3>
+        <div id="g4List"></div>
+        <button type="button" class="btn btn-green" style="margin-top:12px;" id="g4Check">✅ Periksa</button>
+      `;
+      const wrap = document.getElementById('g4List');
+      list.forEach((item, i) => {
+        const row = document.createElement('div');
+        row.className = 'lkpd-row-match';
+        row.innerHTML = `
+          <span style="font-size:22px; font-weight:800;">${item.name}</span>
+          <select id="g4-s-${i}">
+            <option value="">-- Pilih --</option>
+            <option value="sehat">✅ Sehat</option>
+            <option value="kurang">⚠️ Kurang Sehat</option>
+          </select>
+        `;
+        wrap.appendChild(row);
+      });
+      document.getElementById('g4Check').onclick = () => {
+        let ok = true;
+        list.forEach((item, i) => {
+          if (document.getElementById('g4-s-' + i).value !== item.cat) ok = false;
+        });
+        if (ok) showSuccess('Pintar! Kamu sudah membedakan makanan sehat dan kurang sehat!');
+        else showEncouragement('Yuk coba lagi! Susu dan ikan sehat, permen dan keripik kurang sehat.');
+      };
+    } else if (lv === 5) {
+      const count = 4;
+      arena.innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:25px;">Level 5 (${info.tier}): Hitung wortel.</h3>
+        <div style="background:#FFFFFF; border:3px dashed var(--btn-orange); border-radius:20px; padding:18px; text-align:center; font-size:48px;">
+          ${'🥕 '.repeat(count)}
+        </div>
+        <div class="selectable-grid" style="grid-template-columns: repeat(4, minmax(70px, 1fr)); margin-top:14px;" id="g5Nums"></div>
+      `;
+      const ng = document.getElementById('g5Nums');
+      [2, 3, 4, 5].forEach(n => {
+        const b = document.createElement('div');
+        b.className = 'choice-tile';
+        b.style.fontSize = '28px';
+        b.textContent = n;
+        b.onclick = () => {
+          if (n === count) {
+            b.classList.add('circled');
+            showSuccess('Benar! Ada 4 wortel!');
+          } else {
+            b.classList.add('wrong-mark');
+            showEncouragement(`Bukan ${n}. Ayo hitung lagi wortelnya ya!`);
+          }
+        };
+        ng.appendChild(b);
+      });
+    } else if (lv === 6) {
+      const pairs = [
+        { label: '🍎 APEL', ans: 'apel' },
+        { label: '🐟 IKAN', ans: 'ikan' },
+        { label: '🥛 SUSU', ans: 'susu' }
+      ];
+      arena.innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:25px;">Level 6 (${info.tier}): Cocokkan nama dengan gambar.</h3>
+        <div id="g6Rows"></div>
+        <button type="button" class="btn btn-green" style="margin-top:12px;" id="g6Check">✅ Cek Cocokkan</button>
+      `;
+      const wrap = document.getElementById('g6Rows');
+      pairs.forEach((p, i) => {
+        const row = document.createElement('div');
+        row.className = 'lkpd-row-match';
+        row.innerHTML = `
+          <span style="font-size:23px; font-weight:800;">${p.label}</span>
+          <select id="g6-s-${i}">
+            <option value="">-- Cocokkan --</option>
+            <option value="apel">Buah Apel</option>
+            <option value="ikan">Lauk Ikan</option>
+            <option value="susu">Minuman Susu</option>
+          </select>
+        `;
+        wrap.appendChild(row);
+      });
+      document.getElementById('g6Check').onclick = () => {
+        let ok = true;
+        pairs.forEach((p, i) => {
+          if (document.getElementById('g6-s-' + i).value !== p.ans) ok = false;
+        });
+        if (ok) showSuccess('Hebat! Semua nama dan gambar sudah cocok!');
+        else showEncouragement('Ayo coba lagi mencocokkan apel, ikan, dan susu!');
+      };
+    } else if (lv === 7) {
+      const deck = ['🍎', '🥕', '🐟', '🍌', '🍎', '🥕', '🐟', '🍌'].sort(() => Math.random() - 0.5);
+      memFlipped = [];
+      memMatched = 0;
+      memLocked = false;
+      arena.innerHTML = `
+        <h3 style="margin:0 0 8px; font-size:25px;">Level 7 (${info.tier}): Kartu memori 4 pasang.</h3>
+        <p style="margin:0 0 10px; font-weight:700;">Temukan 4 pasang gambar yang sama!</p>
+        <div class="memory-grid" id="g7Grid"></div>
+      `;
+      const grid = document.getElementById('g7Grid');
+      deck.forEach((sym, idx) => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'memory-card';
+        card.dataset.sym = sym;
+        card.dataset.idx = idx;
+        card.textContent = '❓';
+        card.onclick = () => {
+          if (memLocked || card.classList.contains('revealed') || card.classList.contains('matched')) return;
+          card.classList.add('revealed');
+          card.textContent = sym;
+          playTone(523.25, 0.12, 'sine');
+          memFlipped.push(card);
+
+          if (memFlipped.length === 2) {
+            memLocked = true;
+            const [c1, c2] = memFlipped;
+            if (c1.dataset.sym === c2.dataset.sym) {
+              c1.classList.add('matched');
+              c2.classList.add('matched');
+              memMatched++;
+              memFlipped = [];
+              memLocked = false;
+              if (memMatched === 4) {
+                showSuccess('Hebat sekali! Semua 4 pasang kartu memori berhasil ditemukan!');
+              }
+            } else {
+              setTimeout(() => {
+                c1.classList.remove('revealed');
+                c2.classList.remove('revealed');
+                c1.textContent = '❓';
+                c2.textContent = '❓';
+                memFlipped = [];
+                memLocked = false;
+                showEncouragement('Belum sama. Ayo coba lagi ingat posisinya ya!');
+              }, 750);
+            }
+          }
+        };
+        grid.appendChild(card);
+      });
+    } else if (lv === 8) {
+      const foods = [
+        { id: 'nasi', label: '🍚 Nasi', ans: 'tenaga' },
+        { id: 'telur', label: '🥚 Telur', ans: 'tumbuh' },
+        { id: 'jeruk', label: '🍊 Jeruk', ans: 'sehat' }
+      ];
+      arena.innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:25px;">Level 8 (${info.tier}): Kelompokkan makanan: tenaga, tumbuh, sehat.</h3>
+        <div id="g8Rows"></div>
+        <button type="button" class="btn btn-green" style="margin-top:12px;" id="g8Check">✅ Cek Kelompok</button>
+      `;
+      const wrap = document.getElementById('g8Rows');
+      foods.forEach((f, i) => {
+        const row = document.createElement('div');
+        row.className = 'lkpd-row-match';
+        row.innerHTML = `
+          <span style="font-size:23px; font-weight:800;">${f.label}</span>
+          <select id="g8-s-${i}">
+            <option value="">-- Pilih Kelompok --</option>
+            <option value="tenaga">⚡ Tenaga</option>
+            <option value="tumbuh">🌱 Tumbuh</option>
+            <option value="sehat">🛡️ Sehat</option>
+          </select>
+        `;
+        wrap.appendChild(row);
+      });
+      document.getElementById('g8Check').onclick = () => {
+        let ok = true;
+        foods.forEach((f, i) => {
+          if (document.getElementById('g8-s-' + i).value !== f.ans) ok = false;
+        });
+        if (ok) showSuccess('Luar biasa! Nasi untuk tenaga, telur untuk tumbuh, jeruk untuk sehat!');
+        else showEncouragement('Semangat! Periksa lagi fungsi nasi, telur, dan jeruk ya!');
+      };
+    } else if (lv === 9) {
+      arena.innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:25px;">Level 9 (${info.tier}): Lanjutkan pola buah dan sayur.</h3>
+        <div style="background:#FFFFFF; border:3px solid var(--btn-green); border-radius:20px; padding:16px; text-align:center; font-size:42px; font-weight:900;">
+          🍎 &nbsp; 🥕 &nbsp; 🍎 &nbsp; 🥕 &nbsp; <span style="color:var(--ink-orange);">❓</span>
+        </div>
+        <div class="selectable-grid" style="grid-template-columns: repeat(3, minmax(110px, 1fr)); margin-top:14px;" id="g9Opts"></div>
+      `;
+      const opts = [
+        { emoji: '🍎', name: 'Apel', ok: true },
+        { emoji: '🥕', name: 'Wortel', ok: false },
+        { emoji: '🍬', name: 'Permen', ok: false }
+      ];
+      const g = document.getElementById('g9Opts');
+      opts.forEach(o => {
+        const d = document.createElement('div');
+        d.className = 'choice-tile';
+        d.innerHTML = `<span class="big-emoji">${o.emoji}</span><span>${o.name}</span>`;
+        d.onclick = () => {
+          if (o.ok) {
+            d.classList.add('circled');
+            showSuccess('Tepat sekali! Polanya apel, wortel, apel, wortel, apel!');
+          } else {
+            d.classList.add('wrong-mark');
+            showEncouragement('Ayo perhatikan polanya: apel lalu wortel. Coba lagi ya!');
+          }
+        };
+        g.appendChild(d);
+      });
+    } else if (lv === 10) {
+      const slots = [
+        { key: 'pokok', label: '1. Makanan Pokok', opts: ['🍚 Nasi', '🍬 Permen', '🥤 Sirup'], ans: '🍚 Nasi' },
+        { key: 'lauk', label: '2. Lauk', opts: ['🐟 Ikan', '🥔 Keripik', '🍭 Gula'], ans: '🐟 Ikan' },
+        { key: 'sayur', label: '3. Sayur', opts: ['🥦 Brokoli', '🍤 Gorengan', '🍩 Donat'], ans: '🥦 Brokoli' },
+        { key: 'buah', label: '4. Buah', opts: ['🍌 Pisang', '🥤 Minuman Manis', '🍬 Permen'], ans: '🍌 Pisang' },
+        { key: 'air', label: '5. Air Putih', opts: ['💧 Air Putih', '🥤 Teh Manis', '🧃 Susu Cokelat Manis'], ans: '💧 Air Putih' }
+      ];
+      arena.innerHTML = `
+        <h3 style="margin:0 0 12px; font-size:25px;">Level 10 (${info.tier}): Susun piring berisi makanan pokok, lauk, sayur, buah, dan air putih.</h3>
+        <div id="g10List"></div>
+        <button type="button" class="btn btn-green" style="margin-top:12px;" id="g10Check">🏆 Selesaikan Level 10</button>
+        <div id="g10Trophy" style="margin-top:18px;"></div>
+      `;
+      const wrap = document.getElementById('g10List');
+      slots.forEach((s, i) => {
+        const row = document.createElement('div');
+        row.className = 'lkpd-row-match';
+        row.innerHTML = `
+          <span style="font-size:21px; font-weight:800;">${s.label}</span>
+          <select id="g10-s-${i}">
+            <option value="">-- Pilih --</option>
+            ${s.opts.map(opt => `<option value="${opt}">${opt}</option>`).join('')}
+          </select>
+        `;
+        wrap.appendChild(row);
+      });
+      document.getElementById('g10Check').onclick = () => {
+        let ok = true;
+        slots.forEach((s, i) => {
+          if (document.getElementById('g10-s-' + i).value !== s.ans) ok = false;
+        });
+        if (ok) {
+          showSuccess('Selamat! Kamu menuntaskan Level 10 dengan menu lengkap dan sehat!');
+          document.getElementById('g10Trophy').innerHTML = `
+            <div class="trophy-box">
+              <div class="trophy-icon">🏆</div>
+              <h3 style="margin:8px 0; font-size:32px; color:var(--ink-orange);">JUARA MAKANAN SEHAT!</h3>
+              <p style="margin:0; font-size:22px; font-weight:800; color:var(--ink-green);">
+                Hebat sekali! Kamu sudah menyelesaikan semua 10 level dengan penuh semangat!
+              </p>
+            </div>
+          `;
+        } else {
+          showEncouragement('Hampir tepat! Pilih nasi, ikan, brokoli, pisang, dan air putih ya!');
+        }
+      };
+    }
+  }
+
+  function readDeveloperInfo() {
+    speakText(
+      'Halaman Pengembang. Nama: Aulia Nimas Nawangsih. NIM: 23010684033. Kelas: 2023B. ' +
+      'Supervisor: Fatiha Khoirotunnisa Elfahmi, M.Ed., M.Pd.'
+    );
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    updateStarDisplay();
+    renderLkpd1();
+    renderLkpd2();
+    generateLkpd3();
+    renderLkpd5();
+    renderLevelMap();
+    renderLevel(1);
+    setupCanvases();
+  });
+</script>
+</body>
+</html>
